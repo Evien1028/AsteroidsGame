@@ -22,7 +22,7 @@ public void draw()
   if (press == true){
     fly.move();
   }
-  for(int i = 0; i < petals.size(); i++){
+  for(int i = petals.size()-1; i >= 0; i--){
     petals.get(i).show();
     petals.get(i).move();
     if(dist((float)petals.get(i).getX(), (float)petals.get(i).getY(), (float)fly.getX(), (float)fly.getY())<10)
